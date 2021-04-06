@@ -12,3 +12,7 @@
 There are several versions available, e.g.
 * GV100AD format, fixed record length
 * Excel workbook
+
+[Germany current Corona rules](https://www.bundesregierung.de/breg-de/themen/coronavirus/corona-diese-regeln-und-einschraenkung-gelten-1734724)
+
+[Federal Corona rules](https://www.bundesregierung.de/breg-de/themen/coronavirus/corona-bundeslaender-1745198), e.g. Mecklenburg-Vorpommern
